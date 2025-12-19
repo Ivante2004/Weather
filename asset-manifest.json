@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Weather/static/css/main.53b51225.css",
+    "main.js": "/Weather/static/js/main.2e002663.js",
+    "static/media/background.jpg": "/Weather/static/media/background.54e61f9a4ff1bb37a97b.jpg",
+    "index.html": "/Weather/index.html",
+    "main.53b51225.css.map": "/Weather/static/css/main.53b51225.css.map",
+    "main.2e002663.js.map": "/Weather/static/js/main.2e002663.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.53b51225.css",
+    "static/js/main.2e002663.js"
+  ]
+}
